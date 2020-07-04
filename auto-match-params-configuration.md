@@ -3,7 +3,9 @@ in `params.yaml`, params string as follows
 basedir: /home/shan/2019
 mainteam: HFUTEngine
 
-masterHost: 172.17.0.1:8000
+masterHost: 172.17.0.1
+masterPort: 8000
+
 retrywait: 30
 
 # choose: [sequent, random]
